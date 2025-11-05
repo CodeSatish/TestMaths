@@ -44,7 +44,7 @@ function App() {
   // Timer logic
   useEffect(() => {
     if (mode === "quiz" && !showResult && quizQuestions.length > 0) {
-      setTimeLeft(30);
+      setTimeLeft(90);
       timerRef.current = setInterval(() => {
         setTimeLeft((prev) => {
           if (prev <= 1) {
@@ -89,7 +89,7 @@ function App() {
     setScore(0);
     setUserAnswer("");
     setShowResult(false);
-    setTimeLeft(30);
+    setTimeLeft(90);
     setMode("quiz");
   };
 
@@ -111,7 +111,7 @@ function App() {
       setCurrentQ(currentQ + 1);
       setUserAnswer("");
       setShowResult(false);
-      setTimeLeft(30);
+      setTimeLeft(90);
     } else {
       const finalScore = isCorrect ? score + 1 : score;
       const newStats = {
@@ -168,7 +168,7 @@ function App() {
             >
               <Play className='w-12 h-12 mx-auto mb-3' />
               <h3 className='text-xl font-bold'>Start Quiz</h3>
-              <p className='text-sm mt-1'>10 questions • 30s each</p>
+              <p className='text-sm mt-1'>10 questions • 90s each</p>
             </button>
 
             <button
