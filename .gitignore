@@ -12,6 +12,10 @@ dist
 dist-ssr
 *.local
 
+# Allow public folder (for questions.json)
+!public/
+!public/questions.json
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
